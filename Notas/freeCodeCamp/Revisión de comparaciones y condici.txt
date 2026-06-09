@@ -1,0 +1,44 @@
+Revisión de comparaciones y condicionales en JavaScript
+
+Comparaciones y nulltipos undefinedde datos
+Comparaciones yundefined : Una variable es undefinedcuando se ha declarado pero no se le ha asignado un valor. Es el valor predeterminado de las variables no inicializadas y los parámetros de función a los que no se les proporcionó un argumento. undefinedse convierte en NaNen contextos numéricos, lo que hace que todas las comparaciones numéricas con undefineddevuelvan false.
+console.log(undefined < 0); // false (NaN < 0 is false)
+console.log(undefined >= 0); // false (NaN >= 0 is false)
+Comparaciones ynull : El nulltipo representa la ausencia intencional de un valor. nullse convierte en 0en contextos numéricos, lo que puede resultar en un comportamiento inesperado en comparaciones numéricas:
+console.log(null < 0); // false (0 < 0 is false)
+console.log(null >= 0); // true (0 >= 0 is true)
+Al usar el operador de igualdad ( ==), nully undefinedsolo son iguales entre sí y consigo mismos:
+console.log(null == undefined); // true
+console.log(null == 0); // false
+console.log(undefined == NaN); // false
+Sin embargo, al usar el operador de igualdad estricta ( ===), que comprueba tanto el valor como el tipo sin realizar una conversión de tipo, nully undefinedno son iguales:
+console.log(null === undefined); // false
+switchDeclaraciones
+Definición : Una switchinstrucción evalúa una expresión y compara su valor con una serie de casecláusulas. Cuando se encuentra una coincidencia, se ejecuta el bloque de código asociado a ese caso. breakSe debe colocar una instrucción al final de cada caso para finalizar su ejecución y continuar con el siguiente. El defaultcaso es opcional y solo se ejecuta si ninguno de los demás casos coincide. El defaultcaso se coloca al final de una switchinstrucción.
+const dayOfWeek = 3; 
+
+switch (dayOfWeek) {
+  case 1:
+    console.log("It's Monday! Time to start the week strong.");
+    break;
+  case 2:
+    console.log("It's Tuesday! Keep the momentum going.");
+    break;
+  case 3:
+    console.log("It's Wednesday! We're halfway there.");
+    break;
+  case 4:
+    console.log("It's Thursday! Almost the weekend.");
+    break;
+  case 5:
+    console.log("It's Friday! The weekend is near.");
+    break;
+  case 6:
+    console.log("It's Saturday! Enjoy your weekend.");
+    break;
+  case 7:
+    console.log("It's Sunday! Rest and recharge.");
+    break;
+  default:
+    console.log("Invalid day! Please enter a number between 1 and 7.");
+}

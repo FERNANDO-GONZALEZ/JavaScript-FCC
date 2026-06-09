@@ -1,0 +1,67 @@
+
+Conceptos básicos de cadenas de caracteres
+
+Definición : Una cadena es una secuencia de caracteres entre comillas simples, comillas dobles o acentos graves. Las cadenas son tipos de datos primitivos e inmutables. La inmutabilidad significa que, una vez creada, una cadena no se puede modificar.
+Acceso a caracteres de una cadena : Para acceder a un carácter de una cadena, puede usar la notación de corchetes e indicar el índice. Un índice es la posición de un carácter dentro de una cadena y comienza en cero.
+const developer = "Jessica";
+console.log(developer[0]); // J
+\n(Carácter de nueva línea) : Puede crear una nueva línea en una cadena utilizando el \ncarácter de nueva línea.
+const poem = "Roses are red,\nViolets are blue,\nJavaScript is fun,\nAnd so are you.";
+console.log(poem);
+Escape de cadenas : Puede escapar caracteres en una cadena colocando barras invertidas ( \) delante de las comillas.
+const statement = "She said, \"Hello!\"";
+console.log(statement); // She said, "Hello!"
+Literales de plantilla (cadenas de plantilla) e interpolación de cadenas
+Definición : Las plantillas literales se definen con comillas invertidas (`). Permiten una manipulación de cadenas más sencilla, incluyendo la inserción de variables directamente dentro de una cadena, una función conocida como interpolación de cadenas.
+const name = "Jessica";
+const greeting = `Hello, ${name}!`; 
+console.log(greeting); // "Hello, Jessica!"
+ASCII, el charCodeAt()método y el fromCharCode()método
+ASCII : ASCII (Código Estándar Estadounidense para el Intercambio de Información) es un estándar de codificación de caracteres que se utiliza para representar caracteres básicos del inglés mediante valores numéricos. En lecciones anteriores se presenta ASCII charCodeAt()y fromCharCode()se utilizan ejemplos.
+Unicode : Las cadenas de JavaScript utilizan Unicode internamente, específicamente la codificación UTF-16. Para los primeros 128 caracteres (letras latinas básicas, dígitos y símbolos comunes), los valores Unicode coinciden con los códigos ASCII. Por eso, los ejemplos basados ​​en ASCII siguen funcionando en JavaScript.
+Método : Este charCodeAt()método devuelve la unidad de código UTF-16 del carácter en un índice específico. Para los caracteres latinos básicos, este valor coincide con el código ASCII.
+const letter = "A";
+console.log(letter.charCodeAt(0));  // 65
+El fromCharCode()método : Este método convierte un código ASCII en su carácter correspondiente.
+const char = String.fromCharCode(65);
+console.log(char);  // A
+Otros métodos comunes para cadenas de caracteres
+Método : Este indexOfmétodo se utiliza para buscar una subcadena dentro de una cadena. Si se encuentra la subcadena, indexOfdevuelve el índice (o posición) de su primera aparición. Si no se encuentra, indexOfdevuelve -1, lo que indica que la búsqueda no tuvo éxito.
+const text = "The quick brown fox jumps over the lazy dog.";
+console.log(text.indexOf("fox")); // 16
+console.log(text.indexOf("cat")); // -1
+Método : Este includes()método se utiliza para comprobar si una cadena contiene una subcadena específica. Si se encuentra la subcadena dentro de la cadena, el método devuelve verdadero. De lo contrario, devuelve falso.
+const text = "The quick brown fox jumps over the lazy dog.";
+console.log(text.includes("fox")); // true
+console.log(text.includes("cat")); // false
+El slice()método : Este método extrae una porción de una cadena y devuelve una nueva cadena, sin modificar la original. Recibe dos parámetros: el índice inicial y el índice final (opcional).
+const text = "freeCodeCamp";
+console.log(text.slice(0, 4));  // "free"
+console.log(text.slice(4, 8));  // "Code"
+console.log(text.slice(8, 12)); // "Camp"
+El toUpperCase()método : Este método convierte todos los caracteres a mayúsculas y devuelve una nueva cadena con todos los caracteres en mayúsculas.
+const text = "Hello, world!";
+console.log(text.toUpperCase()); // "HELLO, WORLD!"
+El toLowerCase()método : Este método convierte todos los caracteres de una cadena a minúsculas.
+const text = "HELLO, WORLD!"
+console.log(text.toLowerCase()); // "hello, world!"
+El replace()método permite encontrar un valor específico (como una palabra o un carácter) en una cadena y reemplazarlo por otro. El método devuelve una nueva cadena con el valor reemplazado y deja la original sin cambios, ya que las cadenas de JavaScript son inmutables.
+const text = "I like cats";
+console.log(text.replace("cats", "dogs")); // "I like dogs"
+El replaceAll()método : Este método permite encontrar todas las ocurrencias de un valor específico (una palabra, carácter o patrón) en una cadena y reemplazarlas por otro valor. Funciona de forma similar a replace(), pero en lugar de detenerse tras la primera coincidencia, actualiza cada coincidencia encontrada en la cadena.
+const text = "I love cats and cats are so much fun!";
+console.log(text.replaceAll("cats", "dogs")); // "I love dogs and dogs are so much fun!"
+El repeat()método : Este método se utiliza para repetir una cadena un número determinado de veces.
+const text = "Hello";
+console.log(text.repeat(3)); // "HelloHelloHello"
+El trim()método : Este método se utiliza para eliminar los espacios en blanco tanto del principio como del final de una cadena.
+const text = "  Hello, world!  ";
+console.log(text.trim()); // "Hello, world!"
+El trimStart()método : Este método elimina los espacios en blanco del principio (o "inicio") de la cadena.
+const text = "  Hello, world!  ";
+console.log(text.trimStart()); // "Hello, world!  "
+El trimEnd()método : Este método elimina los espacios en blanco del final de la cadena.
+const text = " Hello, world! ";
+console.log(text.trimEnd()); // "  Hello, world!"
+Métodoprompt() : Este método se utilizawindow para obtener información del usuario mediante un cuadro de diálogo. Requiere dos argumentos. El primero es el mensaje que aparecerá en el cuadro de diálogo, generalmente solicitando al usuario que ingrese información. El segundo es un valor predeterminado opcional que rellenará el campo de entrada inicialmente.
+const answer = window.prompt("What's your favorite animal?"); // This will chang

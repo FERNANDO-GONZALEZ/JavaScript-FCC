@@ -1,0 +1,108 @@
+    #container{
+        width: 100%;
+        margin: 0px auto;
+        border: 1px solid black;
+    }  
+      
+    body{
+        width: 100%;
+        margin: 0px auto;
+        background: lightgray;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    nav{
+        background: lightblue;
+        height: 40px;
+    }
+
+    nav ul li{
+        float: left;
+        list-style: none;
+        margin: 10px;
+    }
+
+    .article{
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    /*border-bottom: 1px solid #333;*/
+    }
+
+    .article :first-child{
+        padding-top: 10px;
+        border-top: solid #333;
+    }
+
+    .article h2{
+        font-size: 30px;
+        color: #333;
+    }
+    .article p{
+        font-size: 16px;
+        font-weight: bold;
+        color: #666;
+    }
+    .article img{
+        display: block;
+        margin: auto;
+        width: 80px;
+    }
+
+    .box{
+        background-color: #ddd;
+        padding: 20px;
+    }
+    .box ul, .box ol{
+        margin-left: 20px;
+    }
+    .box li{
+        margin-bottom: 10px;
+    }
+    #content{
+        float: left;
+        width: 80%;
+        background-color: #ccc;
+        min-height: 700px;
+        padding-left: 10px;
+    }
+    .clear{
+        clear:both;
+    }
+
+    aside{
+        width: calc(20%-20px);
+        /* width: 20%; */
+        float:left;
+        background:cadetblue;
+        min-height: 700px;
+        padding: 10px;
+    }
+
+
+
+    header{
+        background-color: #bbb;
+        padding: 20px;
+        text-align: center;
+        height: 100px;
+    }
+    header h1{
+        color: #333;
+    }
+
+    footer{
+        background-color: black;
+        color: lightblue;
+        text-align: center;
+        height: 80px;
+        line-height: 40px;
+        padding: 20px;
+        text-align: center;
+        float: left;
+        width: 100%;
+    }
+
+    
+
